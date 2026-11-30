@@ -1,6 +1,6 @@
 {
   "colegio": "Comedor San Román",
-  "actualizado": "noviembre 2026",
+  "actualizado": "diciembre 2026",
   "meses": {
     "2026-08": {
       "3":  ["Pasta corta con salsa fileto", "Fruta"],
@@ -95,6 +95,17 @@
       "26": ["Variedad de pizzas", "Fruta"],
       "27": ["Patitas con papas doré", "Helado"],
       "30": ["Tallarines con salsa mixta", "Fruta"]
+    },
+    "2026-12": {
+      "1":  ["Bastones de merluza con arroz a la manteca", "Opción: ensalada tricolor", "Gelatina"],
+      "2":  ["Pizzetas", "Flan"],
+      "3":  ["Albóndigas con arroz", "Durazno en almíbar"],
+      "4":  ["Nuggets con papas bastón", "Helado"],
+      "7":  ["Feriado"],
+      "8":  ["Feriado"],
+      "9":  ["Pasta corta con salsa cheddar o fileto", "Fruta"],
+      "10": ["Pollo crispy con puré de papas", "Opción: tomate en cubos", "Alfajor Guaymallén"],
+      "11": ["🏖️ ¡Felices vacaciones!", "Hamburguesas con papas", "Helado de agua"]
     }
   }
 }
